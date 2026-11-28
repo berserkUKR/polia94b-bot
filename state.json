@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/figuristi-z-dnipra-uviyshli-do-simki-naykrashchih-na-etapi-gran-pri-u-ssha",
-  "news:https://dnepr.info/uk/news/generatori-u-dvorah-dnipra-yak-pravilno-vstanovlyuvati-koristuvatisya-ta-yakih-shtrafiv-chekati-za-porushennya",
   "news:https://dnepr.info/uk/news/goroskop-dlya-vsih-znakiv-zodiaku-na-22-listopada-2026-roku",
   "news:https://dnepr.info/uk/news/goroskop-na-12-listopada-dlya-vsih-znakiv-zodiaku",
   "news:https://dnepr.info/uk/news/goroskop-na-15-listopada-dlya-vsih-znakiv-zodiaku",
@@ -661,6 +659,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/ponad-20-atak-na-dnipropetrovshhynu-poranenyj-u-nikopolskomu-rajoni/",
   "news:https://www.dnipro.media/novyny-dnipro/ponad-20-atak-na-dnipropetrovshhynu-ye-zagyblyj-i-poraneni/",
   "news:https://www.dnipro.media/novyny-dnipro/ponad-20-atak-na-dnipropetrovshhynu-zagynula-odna-lyudyna-na-nikopolshhyni/",
+  "news:https://www.dnipro.media/novyny-dnipro/ponad-40-atak-bezpilotnykamy-chetvero-poranenyh-na-dnipropetrovshhyni/",
   "news:https://www.dnipro.media/novyny-dnipro/ponad-40-atak-rosiyan-na-dnipropetrovshhynu-zagynula-zhinka-8-poranenyh/",
   "news:https://www.dnipro.media/novyny-dnipro/ponad-50-atak-na-dnipropetrovshhynu-rosiyany-byly-po-kryvorizhzhyu-i-nikopolshhyni/",
   "news:https://www.dnipro.media/novyny-dnipro/ppo-zbyla-16-bezpilotnykiv-nad-dnipropetrovshhynoyu/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13521",
   "tg:korbanofficial/13522",
   "tg:korbanofficial/13523",
-  "tg:korbanofficial/13524"
+  "tg:korbanofficial/13524",
+  "tg:korbanofficial/13525"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
