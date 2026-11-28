@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/grafik-vidklyuchennya-svitla-na-22-listopada-u-dnipri-ta-oblasti-diyut-pogodinni-y-ekstreni-vidklyuchennya",
-  "news:https://dnepr.info/uk/news/grafik-vidklyuchennya-svitla-u-dnipri-na-10-listopada-onovlena-informaciya",
   "news:https://dnepr.info/uk/news/grafik-vidklyuchennya-vodi-u-dnipri-na-27-listopada",
   "news:https://dnepr.info/uk/news/grafiki-vidklyuchennya-svitla-na-15-listopada-de-na-dnipropetrovshchini-vimikatimut-za-rozkladom-a-de-ekstreno",
   "news:https://dnepr.info/uk/news/grafiki-vidklyuchennya-svitla-u-dnipri-ta-oblasti-na-24-listopada",
@@ -532,6 +530,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-28-lystopada-2026-onovlennya-1855/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-28-lystopada-2026-onovlennya-2357/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-28-lystopada-2026/",
+  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-29-lystopada-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/gromadska-rada-pry-dniprovskij-miskradi-onovyla-sklad-ta-stvoryla-12-komitetiv/",
   "news:https://www.dnipro.media/novyny-dnipro/iphone-17-pro-b-v-chi-vzhivanii-iphone-16-pro-sho-krashe-obrati/",
   "news:https://www.dnipro.media/novyny-dnipro/kav-yarnya-z-dnipra-stala-najkrashhoyu-v-ukrayini-za-versiyeyu-restorannoyi-premiyi-sil/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13523",
   "tg:korbanofficial/13524",
   "tg:korbanofficial/13525",
-  "tg:korbanofficial/13527"
+  "tg:korbanofficial/13527",
+  "tg:korbanofficial/13528"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
