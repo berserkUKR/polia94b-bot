@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/mokriy-snig-ta-silniy-viter-prognoz-pogodi-na-24-listopada-u-dnipri",
   "news:https://dnepr.info/uk/news/moroz-do-40-ta-bez-opadiv-yakoyu-bude-pogoda-u-dnipri-ta-oblasti-29-listopada",
   "news:https://dnepr.info/uk/news/mozhna-zaryaditisya-ta-zigritisya-u-dnipri-na-prospekti-mazepi-z-yavilisya-avtobusi-nezlamnosti",
   "news:https://dnepr.info/uk/news/na-dnipro-nasuvayetsya-poholodannya-koli-chekati-snigu-ta-moroziv",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13528",
   "tg:korbanofficial/13530",
   "tg:korbanofficial/13531",
-  "tg:korbanofficial/13532"
+  "tg:korbanofficial/13532",
+  "tg:korbanofficial/13533"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
