@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/na-topoli-3-u-dnipri-dobudovuyut-noviy-rinok-shcho-vzhe-oblashtuvali",
-  "news:https://dnepr.info/uk/news/na-vokzali-dnipra-z-23-listopada-timchasovo-zakrivayut-kimnati-vidpochinku-u-chomu-prichina",
   "news:https://dnepr.info/uk/news/na-zaporizkomu-shose-u-dnipri-hochut-pobuduvati-velikiy-sportkompleks",
   "news:https://dnepr.info/uk/news/na-zh-m-pridniprovskiy-u-dnipri-skarzhatsya-na-zhinku-yaka-nishchat-pribudinkovi-klumbi",
   "news:https://dnepr.info/uk/news/naslidki-udaru-po-krivomu-rogu-u-likarnyah-zalishayutsya-28-lyudey-4-richniy-hlopchik-u-tyazhkomu-stani",
@@ -1042,7 +1040,9 @@
   "tg:korbanofficial/13531",
   "tg:korbanofficial/13532",
   "tg:korbanofficial/13533",
-  "tg:korbanofficial/13534"
+  "tg:korbanofficial/13534",
+  "tg:korbanofficial/13535",
+  "tg:korbanofficial/13536"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
