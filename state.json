@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/mayemo-vazhlivu-peremogu-na-dnipropetrovshchini-pereymenuvali-vulicyu-ilfa-i-petrova",
   "news:https://dnepr.info/uk/news/mayzhe-3-8-mlrd-grn-na-kulturu-u-dnipri-planuyut-zbilshiti-maybutniy-byudzhet-programi",
   "news:https://dnepr.info/uk/news/mcdonald-s-zapustiv-vidachu-zamovlen-cherez-shafki-chi-bude-noviy-format-u-dnipri",
   "news:https://dnepr.info/uk/news/minkult-virishuye-dolyu-budinku-na-vokzalniy-u-dnipri-ta-davnih-kurganiv-oblasti-pro-shcho-ydetsya",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13527",
   "tg:korbanofficial/13528",
   "tg:korbanofficial/13530",
-  "tg:korbanofficial/13531"
+  "tg:korbanofficial/13531",
+  "tg:korbanofficial/13532"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
