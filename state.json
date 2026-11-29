@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/na-prospekti-ivana-mazepi-v-dnipri-spalahnulo-avto-video",
   "news:https://dnepr.info/uk/news/na-remont-poshkodzhenogo-korpusu-meduniversitetu-v-dnipri-vidilyat-shche-4-1-mln-grn",
   "news:https://dnepr.info/uk/news/na-topoli-3-u-dnipri-dobudovuyut-noviy-rinok-shcho-vzhe-oblashtuvali",
   "news:https://dnepr.info/uk/news/na-vokzali-dnipra-z-23-listopada-timchasovo-zakrivayut-kimnati-vidpochinku-u-chomu-prichina",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13530",
   "tg:korbanofficial/13531",
   "tg:korbanofficial/13532",
-  "tg:korbanofficial/13533"
+  "tg:korbanofficial/13533",
+  "tg:korbanofficial/13534"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
