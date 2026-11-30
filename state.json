@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/pelmen-tvarini-antistres-u-dnipri-pomitili-kumednu-reklamu-trendovih-igrashok",
-  "news:https://dnepr.info/uk/news/pereboji-z-ruhom-tramvajiv-i-troleybusiv-yak-pracyuye-elektrotransport-u-dnipri",
   "news:https://dnepr.info/uk/news/perekazi-vid-rodichiv-na-kartku-v-ukrajini-koli-dovedetsya-splatiti-podatok",
   "news:https://dnepr.info/uk/news/perekrili-ruh-sicheslavskoyu-naberezhnoyu-v-dnipri-yak-jide-transport",
   "news:https://dnepr.info/uk/news/perestav-vihoditi-na-zv-yazok-tizhden-tomu-u-dnipri-znik-46-richniy-cholovik",
@@ -503,6 +501,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/iphone-17-pro-b-v-chi-vzhivanii-iphone-16-pro-sho-krashe-obrati/",
   "news:https://www.dnipro.media/novyny-dnipro/kav-yarnya-z-dnipra-stala-najkrashhoyu-v-ukrayini-za-versiyeyu-restorannoyi-premiyi-sil/",
   "news:https://www.dnipro.media/novyny-dnipro/koli-stil-ce-bilshe-nizh-prosto-stilnicya-z-oporami/",
+  "news:https://www.dnipro.media/novyny-dnipro/kolyvalky-chy-pilkery-iaka-bleshnia-naikrashcha-dlia-shchuky-ta-okunia/",
   "news:https://www.dnipro.media/novyny-dnipro/majzhe-20-atak-bezpilotnykamy-na-dnipropetrovshhynu-poshkodzheni-torgovelnyj-tsentr-sklady-pidpryyemstvo/",
   "news:https://www.dnipro.media/novyny-dnipro/majzhe-20-atak-na-dnipropetrovshhynu-rosiyany-byly-po-shesty-rajonah/",
   "news:https://www.dnipro.media/novyny-dnipro/majzhe-30-atak-na-dnipropetrovshhynu-poraneno-6-lyudej/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13536",
   "tg:korbanofficial/13538",
   "tg:korbanofficial/13539",
-  "tg:korbanofficial/13540"
+  "tg:korbanofficial/13540",
+  "tg:korbanofficial/13541"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
