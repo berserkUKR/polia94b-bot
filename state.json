@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/pogoda-v-dnipri-27-listopada-mozhliviy-snig",
   "news:https://dnepr.info/uk/news/pogoda-v-dnipri-30-listopada-meteozalezhnim-prigotuvatisya",
   "news:https://dnepr.info/uk/news/pogrozhuvali-tck-i-policiyeyu-na-dnipropetrovshchini-vodiy-zmig-zvilnitisya-z-roboti-lishe-cherez-sud",
   "news:https://dnepr.info/uk/news/ponad-10-atak-bpla-yak-minula-nich-na-19-listopada-na-dnipropetrovshchini",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13540",
   "tg:korbanofficial/13541",
   "tg:korbanofficial/13542",
-  "tg:korbanofficial/13543"
+  "tg:korbanofficial/13543",
+  "tg:korbanofficial/13544"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
