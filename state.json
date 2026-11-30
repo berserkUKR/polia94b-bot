@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/nizka-avtobusiv-ta-troleybusiv-u-dnipri-zminili-ruh-16-listopada-detali",
   "news:https://dnepr.info/uk/news/noviy-spivvlasnik-dnipro-areni-rozpoviv-shcho-plani-na-komandu-ye",
   "news:https://dnepr.info/uk/news/ob-yekt-naftogazu-na-dnipropetrovshchini-zaznav-ataki-shcho-vidomo-pro-naslidki",
   "news:https://dnepr.info/uk/news/odnu-ditinu-gospitalizuvali-iz-sudomami-u-dnipri-z-rodini-viluchili-chotiroh-nepovnolitnih",
@@ -836,6 +835,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zupynyly-tramvayi-ta-trolejbusy-cherez-problemy-z-elektrozhyvlennyam/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipropetrovskij-oblasti-za-dvoma-masovymy-adresamy-zareyestrovani-118-chynnyh-pidpryyemtsiv-opendatabot/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipropetrovskij-oblasti-zrosly-tsiny-na-orendu-kvartyr-skilky-koshtuye-zhytlo-u-zhovtni/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dniprovskij-gimnaziyi-planuyut-vidremontuvaty-prymishhennya-za-ponad-5-6-mln-grn/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dniprovskij-miskradi-ta-kp-dniprovskyj-elektrotransport-rozpovily-pro-naslidky-udaru-po-trolejbusnomu-depo/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dniprovskomu-ta-kam-yanskomu-rajonah-cherez-ataku-znestrumleni-naseleni-punkty/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dtek-poyasnyly-prychyny-strybkiv-naprugy-na-dnipropetrovshchyni-2026/",
