@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/p-yatipoverhivka-z-liftom-lishe-na-p-yatiy-poverh-u-dnipri-pomitili-nezvichaynu-pribudovu-foto",
-  "news:https://dnepr.info/uk/news/p-yatiy-den-bez-svitla-u-dnipri-lyudi-perekrili-dorogi-na-peremozi-6-ta-bilya-tc-dafi",
-  "news:https://dnepr.info/uk/news/palac-kulturi-udunt-u-dnipri-potrebuye-dopomogi-pislya-obstrilu",
   "news:https://dnepr.info/uk/news/pelmen-tvarini-antistres-u-dnipri-pomitili-kumednu-reklamu-trendovih-igrashok",
   "news:https://dnepr.info/uk/news/pereboji-z-ruhom-tramvajiv-i-troleybusiv-yak-pracyuye-elektrotransport-u-dnipri",
   "news:https://dnepr.info/uk/news/perekazi-vid-rodichiv-na-kartku-v-ukrajini-koli-dovedetsya-splatiti-podatok",
@@ -1042,7 +1039,10 @@
   "tg:korbanofficial/13533",
   "tg:korbanofficial/13534",
   "tg:korbanofficial/13535",
-  "tg:korbanofficial/13536"
+  "tg:korbanofficial/13536",
+  "tg:korbanofficial/13538",
+  "tg:korbanofficial/13539",
+  "tg:korbanofficial/13540"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
