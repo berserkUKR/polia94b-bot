@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/pogoda-u-dnipri-ta-oblasti-22-listopada-chi-chekati-doshchu-ta-yakoyu-bude-temperatura",
   "news:https://dnepr.info/uk/news/pogoda-u-dnipri-ta-oblasti-28-listopada-anticiklon-prinese-moroz",
   "news:https://dnepr.info/uk/news/pogoda-v-dnipri-27-listopada-mozhliviy-snig",
   "news:https://dnepr.info/uk/news/pogoda-v-dnipri-30-listopada-meteozalezhnim-prigotuvatisya",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13539",
   "tg:korbanofficial/13540",
   "tg:korbanofficial/13541",
-  "tg:korbanofficial/13542"
+  "tg:korbanofficial/13542",
+  "tg:korbanofficial/13543"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
