@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/pracivnicya-miskradi-dnipra-opinilas-sered-naybilshih-kriptodeklarantiv-krajini",
   "news:https://dnepr.info/uk/news/prognoz-pogodi-u-dnipri-na-26-listopada",
   "news:https://dnepr.info/uk/news/prospekt-kalnishevskogo-u-dnipri-pidtopilo-pislya-zlivi-video",
   "news:https://dnepr.info/uk/news/proyekt-biznes-centru-v-dnipri-otrimav-mizhnarodnu-arhitekturnu-nagorodu",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13542",
   "tg:korbanofficial/13543",
   "tg:korbanofficial/13544",
-  "tg:korbanofficial/13545"
+  "tg:korbanofficial/13545",
+  "tg:korbanofficial/13547"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
