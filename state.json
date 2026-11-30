@@ -43,14 +43,13 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/perekazi-vid-rodichiv-na-kartku-v-ukrajini-koli-dovedetsya-splatiti-podatok",
-  "news:https://dnepr.info/uk/news/perekrili-ruh-sicheslavskoyu-naberezhnoyu-v-dnipri-yak-jide-transport",
   "news:https://dnepr.info/uk/news/perestav-vihoditi-na-zv-yazok-tizhden-tomu-u-dnipri-znik-46-richniy-cholovik",
   "news:https://dnepr.info/uk/news/peretvorilisya-na-popil-i-bruht-mer-dnipra-pokazav-znishcheni-kvartiri-v-zhk-de-zaginuv-44-richniy-cholovik",
   "news:https://dnepr.info/uk/news/pershiy-snig-distavsya-dnipra-naprikinci-oseni-foto-ta-video",
   "news:https://dnepr.info/uk/news/pid-chas-odnogo-iz-obstriliv-postrazhdala-naystarisha-cerkva-dnipra",
   "news:https://dnepr.info/uk/news/pid-udarami-opinilisya-dnipro-ta-shche-tri-rayoni-oblasti-shcho-vidomo-pro-naslidki",
   "news:https://dnepr.info/uk/news/pidpriyemec-iz-dnipropetrovshchini-8-raziv-povtorno-vidkrivav-fop-oblast-sered-lideriv-v-ukrajini",
+  "news:https://dnepr.info/uk/news/pishla-z-domu-ta-ne-povernulasya-u-misti-samar-shukayut-17-richnu-divchinu",
   "news:https://dnepr.info/uk/news/pishla-z-domu-tri-dni-tomu-ta-ne-povernulas-u-dnipri-znikla-71-richna-zhinka",
   "news:https://dnepr.info/uk/news/pishov-iz-zhittya-naukovec-kandidat-tehnichnih-nauk-i-docent-universitetu-v-dnipri",
   "news:https://dnepr.info/uk/news/pishov-u-szch-ta-stvoriv-firmu-zhitelka-dnipra-za-groshi-dopomagav-rosiyanam-reyestruvati-starlink",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13538",
   "tg:korbanofficial/13539",
   "tg:korbanofficial/13540",
-  "tg:korbanofficial/13541"
+  "tg:korbanofficial/13541",
+  "tg:korbanofficial/13542"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
