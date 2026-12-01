@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-atakuvali-pidpriyemstvo-harchovoji-promislovosti-vinikla-pozhezha",
   "news:https://dnepr.info/uk/news/u-dnipri-bmw-na-shvidkosti-vrizavsya-u-stovp-podrobici-smertelnoji-dtp-na-kosmichniy",
   "news:https://dnepr.info/uk/news/u-dnipri-cherez-ataku-tyazhko-poranena-74-richna-zhinka-yaki-naslidki-atak-na-oblast",
   "news:https://dnepr.info/uk/news/u-dnipri-cherez-dtp-poshkodzhena-istorichna-pam-yatka",
@@ -604,6 +603,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/ponad-40-atak-na-dnipropetrovshhynu-poraneni-troye-u-tomu-chysli-dytyna/",
   "news:https://www.dnipro.media/novyny-dnipro/ponad-40-atak-rosiyan-na-dnipropetrovshhynu-zagynula-zhinka-8-poranenyh/",
   "news:https://www.dnipro.media/novyny-dnipro/ponad-50-atak-na-dnipropetrovshhynu-rosiyany-byly-po-kryvorizhzhyu-i-nikopolshhyni/",
+  "news:https://www.dnipro.media/novyny-dnipro/povitryanyh-atak-stane-bilshe-prognoz-nato-na-zymu-dlya-dnipra/",
   "news:https://www.dnipro.media/novyny-dnipro/ppo-zbyla-16-bezpilotnykiv-nad-dnipropetrovshhynoyu/",
   "news:https://www.dnipro.media/novyny-dnipro/ppo-zbyla-visim-bpla-nad-dnipropetrovshhynoyu/",
   "news:https://www.dnipro.media/novyny-dnipro/predstavnyky-dnipropetrovshhyny-potrapyly-do-spysku-laureativ-premiyi-up100/",
@@ -1046,8 +1046,10 @@
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
- "sig_today": "2026-12-02|[\"ScheduleApplies\", [[\"2026-12-01T01:00:00+02:00\", \"2026-12-01T08:00:00+02:00\"], [\"2026-12-01T11:30:00+02:00\", \"2026-12-01T18:30:00+02:00\"], [\"2026-12-01T22:00:00+02:00\", \"2026-12-02T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-03|[\"ScheduleApplies\", [[\"2026-12-02T00:00:00+02:00\", \"2026-12-02T05:00:00+02:00\"], [\"2026-12-02T08:30:00+02:00\", \"2026-12-02T15:30:00+02:00\"], [\"2026-12-02T19:00:00+02:00\", \"2026-12-03T00:00:00+02:00\"]]]",
+ "sig_today": "2026-12-02|[\"ScheduleApplies\", [[\"2026-12-02T00:00:00+02:00\", \"2026-12-02T05:00:00+02:00\"], [\"2026-12-02T08:30:00+02:00\", \"2026-12-02T15:30:00+02:00\"], [\"2026-12-02T19:00:00+02:00\", \"2026-12-03T00:00:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-03|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_today": "⚠️ Графік на сьогодні змінився о 00:05",
+ "note_tomorrow": "⚠️ Графік на завтра змінився о 00:05"
 }
