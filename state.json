@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/rosiyani-atakuyut-dnipro-mistyan-poperedili-pro-nebezpeku",
   "news:https://dnepr.info/uk/news/rosiyani-masovano-atakuvali-energetichnu-infrastrukturu-dnipropetrovshchini-chastina-mist-zalishilasya-bez-svitla",
   "news:https://dnepr.info/uk/news/rosiyani-ponad-10-raziv-atakuvali-dnipropetrovshchinu-bezpilotnikami-yaki-naslidki",
   "news:https://dnepr.info/uk/news/rosiyani-vdarili-aviabomboyu-po-gazoviy-sluzhbi-na-dnipropetrovshchini-ye-poraneni",
@@ -379,6 +378,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/feed/",
   "news:https://www.dnipro.media/novyny-dnipro/ford-transit-courier-yak-pidibrati-konfiguraciyu-vantazhnogo-prostoru-pid-potrebi-biznesu-poradi-winner-automotive/",
   "news:https://www.dnipro.media/novyny-dnipro/golosuvannya-za-novyj-statut-dnipra-perenesly-na-9-grudnya-shho-vyrishyla-pogodzhuvalna-rada/",
+  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-1-grudnya-2026-onovlennya-2105/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-1-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-11-lystopada-2026-test-175314/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-12-lystopada-2026-onovlennya-0833/",
