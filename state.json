@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-ta-oblasti-30-listopada-zaprovadili-ekstreni-vidklyuchennya-svitla-grafiki-ne-diyut",
-  "news:https://dnepr.info/uk/news/u-dnipri-ta-oblasti-pobilshalo-avariy-na-elektromerezhah-energetiki-nazvali-golovni-prichini",
-  "news:https://dnepr.info/uk/news/u-dnipri-ta-oblasti-vnaslidok-rosiyskih-atak-ye-poraneni-poshkodzheni-budinki-y-pidpriyemstva",
   "news:https://dnepr.info/uk/news/u-dnipri-ta-oblasti-vveli-ekstreni-vidklyuchennya-svitla-5",
   "news:https://dnepr.info/uk/news/u-dnipri-ta-oblasti-zamist-shesti-nibito-z-yavilos-18-cherg-vidklyuchen-svitla-shcho-vidomo",
   "news:https://dnepr.info/uk/news/u-dnipri-ta-oblasti-zminilasya-situaciya-zi-svitlom-28-listopada-shcho-vidomo-pro-vidklyuchennya",
@@ -522,6 +519,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/page/395/",
   "news:https://www.dnipro.media/novyny-dnipro/page/396/",
   "news:https://www.dnipro.media/novyny-dnipro/page/397/",
+  "news:https://www.dnipro.media/novyny-dnipro/page/398/",
   "news:https://www.dnipro.media/novyny-dnipro/pochesne-konsulstvo-avstriyi-u-dnipri-tymchasovo-perejshlo-na-dystantsijnu-robotu-cherez-poshkodzhennya-budivli/",
   "news:https://www.dnipro.media/novyny-dnipro/podatkova-sluzhba-dnipropetrovshhyny-planuye-vytratyty-6-5-mln-grn-na-ohoronu-svoyih-budivel/",
   "news:https://www.dnipro.media/novyny-dnipro/podorozh-mizh-mistamy-iak-obraty-optymalnyi-reis/",
@@ -786,6 +784,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovani-ekstreni-vidklyuchennya-elektroenergiyi-2026-4/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovani-ekstreni-vidklyuchennya-elektroenergiyi-2026-5/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovani-ekstreni-vidklyuchennya-svitla-2026-2/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-vidklyuchennya-elektroenergiyi-2026-2/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-vidklyuchennya-elektroenergiyi-2026-3/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-vidklyuchennya-elektroenergiyi-2026/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13560",
   "tg:korbanofficial/13561",
   "tg:korbanofficial/13562",
-  "tg:korbanofficial/13563"
+  "tg:korbanofficial/13563",
+  "tg:korbanofficial/13564"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
