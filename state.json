@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-gorit-sklad-konditerskoji-fabriki-pislya-vorozhoji-ataki-ye-poraneniy",
-  "news:https://dnepr.info/uk/news/u-dnipri-meshkanci-perekrili-dorogu-cherez-trivalu-vidsutnist-svitla-shcho-vidpovili-v-dtek",
   "news:https://dnepr.info/uk/news/u-dnipri-na-bagatopoverhivci-z-yavivsya-masshtabniy-mural-iz-geometrichnim-ornamentom",
   "news:https://dnepr.info/uk/news/u-dnipri-na-dva-tizhni-perekrili-odnu-z-vulic-samarskogo-rayonu",
   "news:https://dnepr.info/uk/news/u-dnipri-na-peremozi-vzhe-zapalili-novorichnu-yalinku-cogo-razu-u-nezvichnomu-misci",
@@ -674,6 +672,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-energetyky-dtek-prokladayut-tymchasovyy-kabel-dlya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-spryamuvaty-subventsiyu-rajonnij-vijskovij-administratsiyi-na-tehniku-palne-ta-komunalni-poslugy/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-vydilyty-1-5-mln-grn-na-dopomogu-lyudyam-iz-poshkodzhenym-zhytlom/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-zbilshyty-finansuvannya-remontu-budynkiv-ta-zahodiv-shhodo-bezprytulnyh-tvaryn/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-zminyty-pravyla-vykorystannya-byudzhetnoyi-subventsiyi-dlya-oblasnoyi-podatkovoyi-sluzhby/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-zminyty-programu-sotszahystu/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-kryvomu-rozi-ta-pavlogradi-pratsyuyut-nad-vidnovlennyam-elektryky-pislya-rosijskyh-udariv/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13551",
   "tg:korbanofficial/13552",
   "tg:korbanofficial/13553",
-  "tg:korbanofficial/13555"
+  "tg:korbanofficial/13555",
+  "tg:korbanofficial/13558"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
