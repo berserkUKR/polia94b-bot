@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-ryatuyut-psa-yakiy-vizhiv-pislya-obstrilu-shkoli-v-komishuvasi-de-zaginuli-desyatki-lyudey",
   "news:https://dnepr.info/uk/news/u-dnipri-skasuvali-ekstreni-vidklyuchennya-grafiki-dlya-dtek-i-cek-na-18-listopada",
   "news:https://dnepr.info/uk/news/u-dnipri-skasuvali-ekstreni-vidklyuchennya-grafiki-svitla-na-14-listopada",
   "news:https://dnepr.info/uk/news/u-dnipri-skasuvali-shchorichniy-blagodiyniy-zabig-mikolaychikiv-u-chomu-prichina",
@@ -287,6 +286,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/departament-ekopolityky-miskrady-dnipra-hochut-pozbavyty-kontrolyu-za-utrymannyam-kladovyshh-ta-pohovannyam-samotnih-lyudej/",
   "news:https://www.dnipro.media/novyny-dnipro/deputata-dnipropetrovskoyi-oblrady-sudytymut-za-nedostovirne-deklaruvannya-na-ponad-55-mln-grn/",
   "news:https://www.dnipro.media/novyny-dnipro/deputata-nikopolskoyi-miskrady-vzyaly-pid-vartu-pislya-smertelnoyi-dtp-u-stani-sp-yaninnya/",
+  "news:https://www.dnipro.media/novyny-dnipro/dlya-ukrayiny-pochnut-vyroblyaty-novi-rakety-do-patriot-polkovnyk-nato/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipro-media-pryyednalosya-do-spilnoyi-zayavy-shhodo-tysku-na-ukrayinsku-pravdu-ta-nezalezhni-media/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipro-media-vtretye-uvijshlo-do-mapy-rekomendovanyh-media-ukrayiny/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshchyna-cherez-ataku-znestrumleno-chastynu-dvokh-mist-ta-2026/",
