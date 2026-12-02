@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-perekrili-ruh-transportu-vsima-mostami",
   "news:https://dnepr.info/uk/news/u-dnipri-pid-chas-ataki-2-grudnya-zaginula-lyudina-ye-poraneni-naslidki-obstrilu",
   "news:https://dnepr.info/uk/news/u-dnipri-pislya-ataki-na-bagatopoverhivku-zaginula-lyudina-poshkodzheno-desyatki-kvartir",
   "news:https://dnepr.info/uk/news/u-dnipri-pislya-ataki-rf-palalo-depo-elektrotransportu-z-yavilisya-foto-naslidkiv",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13555",
   "tg:korbanofficial/13558",
   "tg:korbanofficial/13559",
-  "tg:korbanofficial/13560"
+  "tg:korbanofficial/13560",
+  "tg:korbanofficial/13561"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
