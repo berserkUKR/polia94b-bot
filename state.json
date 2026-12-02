@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-na-bagatopoverhivci-z-yavivsya-masshtabniy-mural-iz-geometrichnim-ornamentom",
-  "news:https://dnepr.info/uk/news/u-dnipri-na-dva-tizhni-perekrili-odnu-z-vulic-samarskogo-rayonu",
-  "news:https://dnepr.info/uk/news/u-dnipri-na-peremozi-vzhe-zapalili-novorichnu-yalinku-cogo-razu-u-nezvichnomu-misci",
   "news:https://dnepr.info/uk/news/u-dnipri-napadnik-pobiv-zhinku-kamenem-po-golovi-ta-vidibrav-ryukzak-shcho-virishiv-sud",
   "news:https://dnepr.info/uk/news/u-dnipri-nevidomi-spalili-konteyneri-dlya-vidhodiv-miscevi-poboyuyutsya-smittyevogo-kolapsu",
   "news:https://dnepr.info/uk/news/u-dnipri-obmezhili-ruh-elektrotransportu-perelik-troleybusiv-yaki-kursuyut",
@@ -300,6 +297,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-16-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-18-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-19-lystopada-adresy/",
+  "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-2-grudnya-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-20-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-22-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-23-lystopada-adresy/",
@@ -1042,7 +1040,9 @@
   "tg:korbanofficial/13552",
   "tg:korbanofficial/13553",
   "tg:korbanofficial/13555",
-  "tg:korbanofficial/13558"
+  "tg:korbanofficial/13558",
+  "tg:korbanofficial/13559",
+  "tg:korbanofficial/13560"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
