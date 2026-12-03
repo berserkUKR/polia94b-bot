@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-znikli-dvoye-17-richnih-hlopciv-trivayut-poshuki",
   "news:https://dnepr.info/uk/news/u-dnipri-znovu-zrosla-kilkist-postrazhdalih-cherez-rankovu-ataku-sered-nih-ditina",
   "news:https://dnepr.info/uk/news/u-dnipri-zupinili-tramvaji-ta-troleybusi-cherez-ekstreni-vidklyuchennya-svitla",
   "news:https://dnepr.info/uk/news/u-dnipro-art-college-povidomili-pro-smert-vikladachki-angliyskoji-movi-z-dnipra",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13568",
   "tg:korbanofficial/13570",
   "tg:korbanofficial/13571",
-  "tg:korbanofficial/13572"
+  "tg:korbanofficial/13572",
+  "tg:korbanofficial/13573"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
