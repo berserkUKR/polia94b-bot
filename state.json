@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dnipri-vstanovlyat-chotirimetrovogo-diduha-koli-ta-de",
   "news:https://dnepr.info/uk/news/u-dnipri-vveli-ekstreni-vidklyuchennya-svitla-grafiki-ne-diyut-2",
   "news:https://dnepr.info/uk/news/u-dnipri-z-15-grudnya-zapustyat-bezkoshtovniy-gromadskiy-transport-shcho-vidomo",
   "news:https://dnepr.info/uk/news/u-dnipri-z-yavivsya-shche-odin-akademichniy-teatr",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13565",
   "tg:korbanofficial/13568",
   "tg:korbanofficial/13570",
-  "tg:korbanofficial/13571"
+  "tg:korbanofficial/13571",
+  "tg:korbanofficial/13572"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
