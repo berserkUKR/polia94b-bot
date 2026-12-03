@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-dniprovskomu-rayoni-rosiyskiy-dron-atakuvav-fermu-zaginuli-20-koriv",
   "news:https://dnepr.info/uk/news/u-dtek-poyasnili-chomu-vinikayut-stribki-naprugi-v-oselyah-dnipra",
   "news:https://dnepr.info/uk/news/u-dtek-vidpovili-chomu-v-dnipri-ta-oblasti-tak-malo-svitla",
   "news:https://dnepr.info/uk/news/u-dvoh-rayonah-dnipra-chastkovo-znikla-voda-koli-povernut",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13571",
   "tg:korbanofficial/13572",
   "tg:korbanofficial/13573",
-  "tg:korbanofficial/13574"
+  "tg:korbanofficial/13574",
+  "tg:korbanofficial/13575"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
