@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-kijivstari-pidtverdili-ataku-na-sviy-ofis-u-dnipri-shcho-vidomo-pro-naslidki",
-  "news:https://dnepr.info/uk/news/u-krivomu-rozi-cherez-znestrumlennya-shahti-zupinili-vidkachuvannya-vodi-ye-zagroza-zatoplennya",
-  "news:https://dnepr.info/uk/news/u-krivomu-rozi-kilkist-poranenih-cherez-rosiyskiy-udar-zrosla-do-20-sered-nih-troye-ditey",
   "news:https://dnepr.info/uk/news/u-krivomu-rozi-perehozhi-zatrimali-vodiya-yakiy-namagavsya-vtekti-pislya-dtp",
   "news:https://dnepr.info/uk/news/u-krivomu-rozi-pislya-udaru-po-zaliznichniy-infrastrukturi-zaginuv-zaliznichnik",
   "news:https://dnepr.info/uk/news/u-krivomu-rozi-pomerla-20-richna-feldsherka-poranena-pid-chas-rosiyskoji-ataki",
@@ -335,10 +332,12 @@
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-26-lystopada-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-3-grudnya-2026-onovlennya-1235/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-3-grudnya-2026-onovlennya-1705/",
+  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-3-grudnya-2026-onovlennya-2240/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-3-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-30-lystopada-2026-onovlennya-1720/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-30-lystopada-2026-onovlennya-2105/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-30-lystopada-2026/",
+  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-4-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-1-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-12-lystopada-2026-onovlennya-1059/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-12-lystopada-2026/",
@@ -488,6 +487,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/page/398/",
   "news:https://www.dnipro.media/novyny-dnipro/page/399/",
   "news:https://www.dnipro.media/novyny-dnipro/page/400/",
+  "news:https://www.dnipro.media/novyny-dnipro/page/401/",
   "news:https://www.dnipro.media/novyny-dnipro/pochesne-konsulstvo-avstriyi-u-dnipri-tymchasovo-perejshlo-na-dystantsijnu-robotu-cherez-poshkodzhennya-budivli/",
   "news:https://www.dnipro.media/novyny-dnipro/podatkova-sluzhba-dnipropetrovshhyny-planuye-vytratyty-6-5-mln-grn-na-ohoronu-svoyih-budivel/",
   "news:https://www.dnipro.media/novyny-dnipro/podorozh-mizh-mistamy-iak-obraty-optymalnyi-reis/",
@@ -1047,9 +1047,9 @@
  "update_offset": 875598969,
  "board_msg_id": 267,
  "sig_today": "2026-12-03|[\"ScheduleApplies\", [[\"2026-12-03T08:00:00+02:00\", \"2026-12-03T12:00:00+02:00\"], [\"2026-12-03T16:00:00+02:00\", \"2026-12-03T23:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-04|[\"WaitingForSchedule\", []]",
+ "sig_tomorrow": "2026-12-04|[\"ScheduleApplies\", [[\"2026-12-04T02:30:00+02:00\", \"2026-12-04T09:30:00+02:00\"], [\"2026-12-04T13:00:00+02:00\", \"2026-12-04T20:00:00+02:00\"], [\"2026-12-04T23:30:00+02:00\", \"2026-12-05T00:00:00+02:00\"]]]",
  "emergency_date": "2026-11-20",
  "board_pinned_v2": true,
  "note_today": "⚠️ Графік на сьогодні змінився о 00:05",
- "note_tomorrow": "⚠️ Графік на завтра змінився о 00:05"
+ "note_tomorrow": "📅 Опубліковано графік на завтра о 22:40"
 }
