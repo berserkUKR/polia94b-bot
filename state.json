@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-krivomu-rozi-perehozhi-zatrimali-vodiya-yakiy-namagavsya-vtekti-pislya-dtp",
   "news:https://dnepr.info/uk/news/u-krivomu-rozi-pislya-udaru-po-zaliznichniy-infrastrukturi-zaginuv-zaliznichnik",
   "news:https://dnepr.info/uk/news/u-krivomu-rozi-pomerla-20-richna-feldsherka-poranena-pid-chas-rosiyskoji-ataki",
   "news:https://dnepr.info/uk/news/u-krivomu-rozi-znayshli-gori-korobok-z-pid-pici-usi-cheki-veli-do-odnogo-miscya-dostavki",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13575",
   "tg:korbanofficial/13576",
   "tg:korbanofficial/13577",
-  "tg:korbanofficial/13579"
+  "tg:korbanofficial/13579",
+  "tg:korbanofficial/13582"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
