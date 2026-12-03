@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-kam-yanskomu-cholovik-poraniv-nozhem-policeyskogo-pid-chas-vtechi",
   "news:https://dnepr.info/uk/news/u-karpatah-p-yatiy-den-shukayut-zhitelya-dnipra-yakiy-zablukav-u-gorah",
   "news:https://dnepr.info/uk/news/u-karpatah-shukayut-32-richnogo-meshkancya-dnipra-cholovik-znik-pid-chas-pohodu-do-ozera",
   "news:https://dnepr.info/uk/news/u-kijivstari-pidtverdili-ataku-na-sviy-ofis-u-dnipri-shcho-vidomo-pro-naslidki",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13572",
   "tg:korbanofficial/13573",
   "tg:korbanofficial/13574",
-  "tg:korbanofficial/13575"
+  "tg:korbanofficial/13575",
+  "tg:korbanofficial/13576"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
