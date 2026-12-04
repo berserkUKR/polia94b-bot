@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/v-ova-utochnili-naslidki-vechirnoji-ataki-na-dnipro-postrazhdali-6-lyudey",
   "news:https://dnepr.info/uk/news/vazhit-lishe-14-gramiv-na-dnipropetrovshchini-pomitili-yaskravogo-chizha",
   "news:https://dnepr.info/uk/news/vberegti-vid-holodovogo-stresu-u-botsadu-dnipra-ryatuyut-unikalni-roslini-pislya-ataki",
   "news:https://dnepr.info/uk/news/vibuhi-u-dnipri-14-listopada-vorog-atakuvav-transportnu-infrastrukturu",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13583",
   "tg:korbanofficial/13584",
   "tg:korbanofficial/13585",
-  "tg:korbanofficial/13586"
+  "tg:korbanofficial/13586",
+  "tg:korbanofficial/13587"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
