@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/u-yakomu-stani-postrazhdali-vnaslidok-udariv-po-dnipru-16-listopada",
   "news:https://dnepr.info/uk/news/uchasniceyu-golosu-krajini-stala-vipusknicya-gimnaziji-z-dnipra",
   "news:https://dnepr.info/uk/news/uchasnik-ansamblyu-z-dnipra-proyshov-do-nastupnogo-etapu-golosu-krajini",
   "news:https://dnepr.info/uk/news/ukrajinska-dizaynerka-otrimala-seryozni-poranennya-pid-chas-obstrilu-v-dnipri",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13579",
   "tg:korbanofficial/13582",
   "tg:korbanofficial/13583",
-  "tg:korbanofficial/13584"
+  "tg:korbanofficial/13584",
+  "tg:korbanofficial/13585"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
