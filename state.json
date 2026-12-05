@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/vnaslidok-ataki-na-dnipro-postrazhdali-dvoye-lyudey",
   "news:https://dnepr.info/uk/news/vnaslidok-dtp-zaginuv-40-richniy-uchitel-gimnaziji-117-u-dnipri",
   "news:https://dnepr.info/uk/news/voda-z-kolodyazya-sprichinila-tyazhke-otruyennya-nemovlyati-na-dnipropetrovshchini",
   "news:https://dnepr.info/uk/news/voloshki-sered-oseni-u-dnipri-pomitili-nezvichne-prirodne-yavishche",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13588",
   "tg:korbanofficial/13589",
   "tg:korbanofficial/13590",
-  "tg:korbanofficial/13591"
+  "tg:korbanofficial/13591",
+  "tg:korbanofficial/13592"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
