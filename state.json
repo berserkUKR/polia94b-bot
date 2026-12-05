@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/vorog-atakuvav-kriviy-rig-dronom-poshkodzheno-zhitlovu-zabudovu-odin-postrazhdaliy",
   "news:https://dnepr.info/uk/news/vorog-atakuye-energosistemu-ukrajini-yaka-situaciya-zi-svitlom-u-dnipri-ta-oblasti",
   "news:https://dnepr.info/uk/news/vorog-ponad-20-raziv-atakuvav-dnipro-i-oblast-poshkodzhena-infrastruktura",
   "news:https://dnepr.info/uk/news/vorog-vdariv-po-zhovtih-vodah-postrazhdali-5-lyudey",
@@ -598,6 +597,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-perekryttya-sicheslavskoyi-naberezhnoyi-zminyly-marshruty-transportu/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-remonty-ta-budivnytstvo-zminyly-ruh-trolejbusiv-tramvayiv-i-avtobusiv-2/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-rosijsku-ataku-poshkodzheni-dev-yat-bagatopoverhivok-u-troh-rajonah-10-poranenyh-ye-zagyblyj/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-rosijsku-ataku-zagynuly-dvoye-lyudej/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-sud-povernuly-gromadi-prymishhennya-vartistyu-ponad-15-mln-grn/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-vidklyuchennya-tyagovyh-pidstantsij-vid-2-grudnya-zamist-trolejbusiv-i-tramvayiv-kursuyut-avtobusy/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-cherez-vorozhu-ataku-prypynylasya-podacha-elektroenergiyi-2026/",
