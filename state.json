@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/vorog-znovu-vdariv-po-dnipru-ye-zagibliy-i-postrazhdali",
-  "news:https://dnepr.info/uk/news/vshchent-rozbiti-dekilka-osel-mer-dnipra-rozpoviv-pro-masshtabi-ruynuvan-pislya-ataki",
   "news:https://dnepr.info/uk/news/vvazhala-shcho-zachineni-dveri-zahistyat-zhitelka-dnipra-led-ne-zaginula-cherez-generator-vdoma",
   "news:https://dnepr.info/uk/news/yak-budut-vidklyuchati-svitlo-v-dnipri-1-grudnya-grafik-dlya-usih-cherg",
   "news:https://dnepr.info/uk/news/yak-diznatisya-grafik-vidklyuchennya-svitla-za-svoyeyu-adresoyu-v-dnipri-instrukciya-dlya-yednipro",
@@ -1042,7 +1040,9 @@
   "tg:korbanofficial/13590",
   "tg:korbanofficial/13591",
   "tg:korbanofficial/13592",
-  "tg:korbanofficial/13593"
+  "tg:korbanofficial/13593",
+  "tg:korbanofficial/13594",
+  "tg:korbanofficial/13596"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
