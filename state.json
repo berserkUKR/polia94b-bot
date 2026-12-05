@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/vidklyuchennya-svitla-u-dnipri-situaciya-na-ranok-25-listopada",
-  "news:https://dnepr.info/uk/news/vidklyuchennya-svitla-u-dnipri-ta-oblasti-14-listopada-de-diyut-ekstreni-obmezhennya",
   "news:https://dnepr.info/uk/news/vidklyuchennya-svitla-u-dnipri-ta-oblasti-28-listopada-grafiki-ekstreni-obmezhennya-ta-adresi-remontiv",
   "news:https://dnepr.info/uk/news/vidklyuchennya-svitla-u-dnipri-ta-oblasti-29-listopada-aktualna-informaciya",
   "news:https://dnepr.info/uk/news/vidklyuchennya-vodi-u-dnipri-21-listopada-spisok-adres",
@@ -1042,7 +1040,9 @@
   "tg:korbanofficial/13586",
   "tg:korbanofficial/13587",
   "tg:korbanofficial/13588",
-  "tg:korbanofficial/13589"
+  "tg:korbanofficial/13589",
+  "tg:korbanofficial/13590",
+  "tg:korbanofficial/13591"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
