@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/yakoyu-bude-pogoda-u-dnipri-ta-oblasti-14-listopada-prognoz-sinoptikiv",
   "news:https://dnepr.info/uk/news/yarmarki-u-staromu-dnipri-shcho-prodavali-ta-zvidki-prijizdili-kupci",
   "news:https://dnepr.info/uk/news/ye-poraneni-poshkodzheni-budinki-gimnaziya-ta-fabrika-shcho-vidomo-pro-naslidki-ataki-na-dnipro",
   "news:https://dnepr.info/uk/news/ye-postrazhdali-u-dnipri-utochnili-naslidki-ataki-24-listopada-foto",
@@ -307,6 +306,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-5-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-6-grudnya-2026-onovlennya-0012/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-6-grudnya-2026/",
+  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-7-grudnya-2026-onovlennya-0001/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-7-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/gromadska-rada-pry-dniprovskij-miskradi-onovyla-sklad-ta-stvoryla-12-komitetiv/",
   "news:https://www.dnipro.media/novyny-dnipro/iphone-17-pro-b-v-chi-vzhivanii-iphone-16-pro-sho-krashe-obrati/",
@@ -1046,8 +1046,10 @@
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
- "sig_today": "2026-12-07|[\"ScheduleApplies\", [[\"2026-12-06T08:00:00+02:00\", \"2026-12-06T14:00:00+02:00\"], [\"2026-12-06T21:00:00+02:00\", \"2026-12-07T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-08|[\"ScheduleApplies\", [[\"2026-12-07T08:00:00+02:00\", \"2026-12-07T11:00:00+02:00\"], [\"2026-12-07T14:30:00+02:00\", \"2026-12-07T20:00:00+02:00\"]]]",
+ "sig_today": "2026-12-07|[\"ScheduleApplies\", [[\"2026-12-07T08:00:00+02:00\", \"2026-12-07T11:00:00+02:00\"], [\"2026-12-07T14:30:00+02:00\", \"2026-12-07T20:00:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-08|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_today": "⚠️ Графік на сьогодні змінився о 00:05",
+ "note_tomorrow": "⚠️ Графік на завтра змінився о 00:05"
 }
