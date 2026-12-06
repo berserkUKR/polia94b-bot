@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-23-listopada-vse-pro-cey-den",
   "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-24-listopada-vse-pro-cey-den",
   "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-26-listopada-vse-pro-cey-den",
   "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-27-listopada-vse-pro-cey-den",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13598",
   "tg:korbanofficial/13599",
   "tg:korbanofficial/13600",
-  "tg:korbanofficial/13601"
+  "tg:korbanofficial/13601",
+  "tg:korbanofficial/13602"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
