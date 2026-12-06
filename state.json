@@ -43,10 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/yakbi-ne-mihaylo-lisenko-mi-b-ne-vporalis-mer-dnipra-rozpoviv-pro-60-metrovu-drabinu-yakoyu-gasili-bagatopoverhivku-pislya-udaru",
-  "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-10-listopada-vse-pro-cey-den",
-  "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-12-listopada-vse-pro-cey-den",
-  "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-13-listopada-vse-pro-cey-den",
   "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-16-listopada-vse-pro-cey-den",
   "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-17-listopada-vse-pro-cey-den",
   "news:https://dnepr.info/uk/news/yake-sogodni-svyato-i-kogo-vitati-z-imeninami-18-listopada-vse-pro-cey-den",
@@ -1042,7 +1038,11 @@
   "tg:korbanofficial/13592",
   "tg:korbanofficial/13593",
   "tg:korbanofficial/13594",
-  "tg:korbanofficial/13596"
+  "tg:korbanofficial/13596",
+  "tg:korbanofficial/13597",
+  "tg:korbanofficial/13598",
+  "tg:korbanofficial/13599",
+  "tg:korbanofficial/13600"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
