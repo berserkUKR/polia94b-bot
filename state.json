@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/privacy-policy",
   "news:https://dnepr.info/uk/reklama-na-sajti",
   "news:https://www.dnipro.media/category/analityky/",
   "news:https://www.dnipro.media/category/biznes-dnipra/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13607",
   "tg:korbanofficial/13608",
   "tg:korbanofficial/13609",
-  "tg:korbanofficial/13610"
+  "tg:korbanofficial/13610",
+  "tg:korbanofficial/13611"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
