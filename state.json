@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/organizations",
   "news:https://dnepr.info/uk/privacy-policy",
   "news:https://dnepr.info/uk/reklama-na-sajti",
   "news:https://www.dnipro.media/category/analityky/",
@@ -332,6 +331,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/na-zabezpechennya-roboty-miskrady-dnipra-vydilyat-majzhe-149-5-mln-grn-na-shho-yih-vytratyat/",
   "news:https://www.dnipro.media/novyny-dnipro/nato-maye-buty-sylnishym-za-rosiyu-mark-ryutte/",
   "news:https://www.dnipro.media/novyny-dnipro/navisho-pereviryati-tovar-pered-vidvantazhennyam-z-knr/",
+  "news:https://www.dnipro.media/novyny-dnipro/nikopol-elektroenerhiya-marzha/",
   "news:https://www.dnipro.media/novyny-dnipro/oleksandr-lickevich-yak-premialnomu-biznesu-zberegti-pributkovist-pid-chas-krizovikh-periodiv/",
   "news:https://www.dnipro.media/novyny-dnipro/oprylyudnenyj-proyekt-poryadku-dennogo-sesiyi-dniprovskoyi-miskrady-zaplanovanoyi-na-9-grudnya/",
   "news:https://www.dnipro.media/novyny-dnipro/page/2/",
