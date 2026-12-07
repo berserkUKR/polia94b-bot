@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://dnepr.info/uk/news/zhitelka-dnipra-zalishila-avto-posered-dorogi-zaradi-shopingu-video",
   "news:https://dnepr.info/uk/news/zhitelya-dnipra-suditimut-za-zgvaltuvannya-ta-vbivstvo-11-richnogo-hlopchika",
   "news:https://dnepr.info/uk/news/zimove-soncestoyannya-2026-koli-v-ukrajini-pochne-zbilshuvatisya-svitloviy-den",
   "news:https://dnepr.info/uk/news/zmini-v-rusi-gromadskogo-transportu-dnipra-21-listopada-yaki-marshruti-kursuyut-inakshe",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13604",
   "tg:korbanofficial/13606",
   "tg:korbanofficial/13607",
-  "tg:korbanofficial/13608"
+  "tg:korbanofficial/13608",
+  "tg:korbanofficial/13609"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
