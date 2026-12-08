@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/avariyni-vidklyuchennya-za-komandoyu-nek-ukrenergo-u-dnipropetrovskiy-2026/",
-  "news:https://www.dnipro.media/novyny-dnipro/best-buy-bez-kordoniv-amerikanska-elektronika-z-dostavkoyu-v-ukrayinu/",
   "news:https://www.dnipro.media/novyny-dnipro/bez-vody-j-svitla-de-v-dnipri-tryvayut-avarijni-remonty-11-lystopada/",
   "news:https://www.dnipro.media/novyny-dnipro/bilshe-40-atak-na-shist-rajoniv-dnipropetrovshhyny-dvoye-zagyblyh-troye-poranenyh/",
   "news:https://www.dnipro.media/novyny-dnipro/bilshist-meshkantsiv-dnipropetrovshhyny-zalyshylysya-bez-svitla-cherez-rosijski-ataky/",
@@ -568,6 +566,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-zbilshyty-finansuvannya-remontu-budynkiv-ta-zahodiv-shhodo-bezprytulnyh-tvaryn/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-zminyty-pravyla-vykorystannya-byudzhetnoyi-subventsiyi-dlya-oblasnoyi-podatkovoyi-sluzhby/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-hochut-zminyty-programu-sotszahystu/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-kp-blagoustrij-mista-hochut-zvilnyty-vid-splaty-chastyny-prybutku-do-miskogo-byudzhetu/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-kryvomu-rozi-ta-pavlogradi-pratsyuyut-nad-vidnovlennyam-elektryky-pislya-rosijskyh-udariv/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-kursuvatymut-dva-tymchasovi-avtobusy-2-za-marshrutom-vul-korolevy-yelyzavety-ii-zh-m-parus-2/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-likarnya-rudnyeva-planuye-zamovyty-fizychnu-ohoronu-troh-ob-yektiv-na-2027-rik/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13611",
   "tg:korbanofficial/13612",
   "tg:korbanofficial/13613",
-  "tg:korbanofficial/13614"
+  "tg:korbanofficial/13614",
+  "tg:korbanofficial/13615"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
