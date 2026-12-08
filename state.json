@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-20-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-22-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-23-lystopada-adresy/",
   "news:https://www.dnipro.media/novyny-dnipro/de-v-dnipri-nemaye-vody-24-lystopada-adresy/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13617",
   "tg:korbanofficial/13618",
   "tg:korbanofficial/13619",
-  "tg:korbanofficial/13620"
+  "tg:korbanofficial/13620",
+  "tg:korbanofficial/13621"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
