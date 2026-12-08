@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/cherez-remont-vodogonu-na-vul-myhajla-dragomanova-u-dnipri-pryzupynena-podacha-vody-na-dvoh-vulytsyah/",
   "news:https://www.dnipro.media/novyny-dnipro/chergovu-sesiyu-dniprovskoyi-miskrady-zaplanuvaly-na-9-grudnya-deputaty-mayut-rozglyanuty-novyj-statut-gromady/",
   "news:https://www.dnipro.media/novyny-dnipro/chomu-rezervnogo-zhivlennya-vistachaye-ne-na-vsi-priladi-yak-pravilno-rozrakhuvati-navantazhennya/",
   "news:https://www.dnipro.media/novyny-dnipro/chuika-4-5-0-nova-versiya-detektora-droniv-ta-yiyi-mozhlivosti/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13613",
   "tg:korbanofficial/13614",
   "tg:korbanofficial/13615",
-  "tg:korbanofficial/13616"
+  "tg:korbanofficial/13616",
+  "tg:korbanofficial/13617"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
