@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/category/istoriya/",
-  "news:https://www.dnipro.media/category/kultura/",
   "news:https://www.dnipro.media/category/miskij-prostir/",
   "news:https://www.dnipro.media/category/pro-dnipro/",
   "news:https://www.dnipro.media/category/rozsliduvannya/",
@@ -1042,7 +1040,9 @@
   "tg:korbanofficial/13608",
   "tg:korbanofficial/13609",
   "tg:korbanofficial/13610",
-  "tg:korbanofficial/13611"
+  "tg:korbanofficial/13611",
+  "tg:korbanofficial/13612",
+  "tg:korbanofficial/13613"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
