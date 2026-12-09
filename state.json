@@ -1046,8 +1046,9 @@
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
- "sig_today": "2026-12-09|[\"WaitingForSchedule\", []]",
+ "sig_today": "2026-12-09|[\"ScheduleApplies\", [[\"2026-12-09T08:30:00+02:00\", \"2026-12-09T15:30:00+02:00\"], [\"2026-12-09T19:00:00+02:00\", \"2026-12-10T00:00:00+02:00\"]]]",
  "sig_tomorrow": "2026-12-10|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_today": "⚠️ Графік на сьогодні змінився о 08:10"
 }
