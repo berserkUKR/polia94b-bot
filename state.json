@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/dniprovodokanal-planuye-kupyty-12-system-zberigannya-elektroenergiyi-za-ponad-30-mln-grn/",
   "news:https://www.dnipro.media/novyny-dnipro/dniprovodokanal-planuye-vytratyty-ponad-308-mln-grn-na-avarijne-obslugovuvannya-merezh-livoberezhzhya-dnipra/",
   "news:https://www.dnipro.media/novyny-dnipro/dniprovska-miskrada-planuye-zatverdyty-onovlenyj-sklad-gromadskoyi-rady/",
   "news:https://www.dnipro.media/novyny-dnipro/dniprovska-pyvovarnya-mova-zdobula-zoloto-sriblo-ta-bronzu-na-mizhnarodnomu-konkursi-european-beer-star-2026/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13624",
   "tg:korbanofficial/13625",
   "tg:korbanofficial/13626",
-  "tg:korbanofficial/13627"
+  "tg:korbanofficial/13627",
+  "tg:korbanofficial/13628"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
