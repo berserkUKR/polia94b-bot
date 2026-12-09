@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshchyna-vidklyuchennya-svitla-cherez-poshkodzhennya-magistralnykh-merezh-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshchyna-zastosovano-ekstreni-vidklyuchennya-za-komandoyu-ukrenergo-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshhyna-otrymala-130-miljoniv-gryven-na-rekonstruktsiyu-likarni-u-kryvomu-rozi/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshhyna-otrymaye-ponad-160-mln-grn-na-shist-proyektiv-u-gromadah-oblasti/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13623",
   "tg:korbanofficial/13624",
   "tg:korbanofficial/13625",
-  "tg:korbanofficial/13626"
+  "tg:korbanofficial/13626",
+  "tg:korbanofficial/13627"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
