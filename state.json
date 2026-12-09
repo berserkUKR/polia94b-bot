@@ -43,11 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/deputata-nikopolskoyi-miskrady-vzyaly-pid-vartu-pislya-smertelnoyi-dtp-u-stani-sp-yaninnya/",
-  "news:https://www.dnipro.media/novyny-dnipro/dlya-sudiv-dnipropetrovshhyny-planuyut-prydbaty-184-zaryadni-stantsiyi-za-12-46-mln-grn/",
-  "news:https://www.dnipro.media/novyny-dnipro/dlya-ukrayiny-pochnut-vyroblyaty-novi-rakety-do-patriot-polkovnyk-nato/",
-  "news:https://www.dnipro.media/novyny-dnipro/dnipro-dniprovskyy-ta-samarivskyy-rayony-ekstreni-vidklyuchennya-svitla-2026/",
-  "news:https://www.dnipro.media/novyny-dnipro/dnipro-media-pryyednalosya-do-spilnoyi-zayavy-shhodo-tysku-na-ukrayinsku-pravdu-ta-nezalezhni-media/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipro-media-vtretye-uvijshlo-do-mapy-rekomendovanyh-media-ukrayiny/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshchyna-avariya-v-energosystemi-zalyshyla-bez-svitla-dnipro-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/dnipropetrovshchyna-cherez-ataku-znestrumleno-chastynu-dvokh-mist-ta-2026/",
@@ -362,6 +357,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/page/413/",
   "news:https://www.dnipro.media/novyny-dnipro/page/414/",
   "news:https://www.dnipro.media/novyny-dnipro/peredavav-fsb-koordynaty-ukrayinskyh-vijskovyh-na-dnipropetrovshhyni-vykryly-jmovirnogo-rosijskogo-agenta-u-lavah-zsu/",
+  "news:https://www.dnipro.media/novyny-dnipro/platnyky-dnipropetrovshhyny-splatyly-majzhe-13-mlrd-grn-pdfo-do-derzhbyudzhetu/",
   "news:https://www.dnipro.media/novyny-dnipro/platnyky-splatyly-ponad-68-2-mln-grn-renty-za-vydobuvannya-vugillya-na-dnipropetrovshhyni/",
   "news:https://www.dnipro.media/novyny-dnipro/pochesne-konsulstvo-avstriyi-u-dnipri-tymchasovo-perejshlo-na-dystantsijnu-robotu-cherez-poshkodzhennya-budivli/",
   "news:https://www.dnipro.media/novyny-dnipro/podatkova-sluzhba-dnipropetrovshhyny-planuye-vytratyty-6-5-mln-grn-na-ohoronu-svoyih-budivel/",
@@ -1042,7 +1038,11 @@
   "tg:korbanofficial/13619",
   "tg:korbanofficial/13620",
   "tg:korbanofficial/13621",
-  "tg:korbanofficial/13622"
+  "tg:korbanofficial/13622",
+  "tg:korbanofficial/13623",
+  "tg:korbanofficial/13624",
+  "tg:korbanofficial/13625",
+  "tg:korbanofficial/13626"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
