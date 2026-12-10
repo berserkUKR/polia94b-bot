@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/feed/",
   "news:https://www.dnipro.media/novyny-dnipro/finplan-agentstva-rozvytku-dnipra-planuyut-skoryguvaty-87-7-mln-grn-na-industrialnyj-park-ta-4-3-mln-grn-zbytkiv/",
   "news:https://www.dnipro.media/novyny-dnipro/ford-transit-courier-yak-pidibrati-konfiguraciyu-vantazhnogo-prostoru-pid-potrebi-biznesu-poradi-winner-automotive/",
   "news:https://www.dnipro.media/novyny-dnipro/golosuvannya-za-novyj-statut-dnipra-perenesly-na-9-grudnya-shho-vyrishyla-pogodzhuvalna-rada/",
@@ -619,6 +618,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-pryzupynyly-ruh-poyizdiv-metro-cherez-avarijne-vidklyuchennya-zhyvlennya/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-pryzupynyly-ruh-tramvayiv-i-kilkoh-trolejbusnyh-marshrutiv-iz-27-lystopada-zranku/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-pryzupynyly-ruh-tramvayiv-i-trolejbusiv-4-6-10-11-15-17-19-21-z-13-00-27-lystopada/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-pryzupynyly-ruh-tramvayiv-trolejbusiv-i-metro-cherez-znestrumlennya-tyagovyh-pidstantsij/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-pryzupynyly-vodopostachannya-na-universalnij-fabrychno-zavodskij-i-prospekti-hmelnytskogo/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-rosijskyj-dron-poshkodyv-desyatypoverhivku-na-peremozi/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-rozkazhut-yak-perejmenovuyut-vulytsi-ta-pozbuvayutsya-radyanskoyi-i-rosijskoyi-spadshhyny/",
