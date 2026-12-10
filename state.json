@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/dniprovska-miskrada-planuye-zatverdyty-onovlenyj-sklad-gromadskoyi-rady/",
   "news:https://www.dnipro.media/novyny-dnipro/dniprovska-pyvovarnya-mova-zdobula-zoloto-sriblo-ta-bronzu-na-mizhnarodnomu-konkursi-european-beer-star-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/dniprovski-pidpryyemtsi-vykupyly-dnipro-arenu-ta-trenuvalnu-bazu-planuyut-povernuty-velykyj-futbol-do-mista/",
   "news:https://www.dnipro.media/novyny-dnipro/dniprovskomu-kp-hochut-dozvolyty-zajmatysya-kejteryngom-ta-garyachym-harchuvannyam/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13626",
   "tg:korbanofficial/13627",
   "tg:korbanofficial/13628",
-  "tg:korbanofficial/13629"
+  "tg:korbanofficial/13629",
+  "tg:korbanofficial/13630"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
