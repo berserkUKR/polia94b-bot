@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-1-grudnya-2026-onovlennya-2105/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-1-grudnya-2026-onovlennya-2135/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-1-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-dtek-na-10-grudnya-2026-onovlennya/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13627",
   "tg:korbanofficial/13628",
   "tg:korbanofficial/13629",
-  "tg:korbanofficial/13630"
+  "tg:korbanofficial/13630",
+  "tg:korbanofficial/13631"
  ],
  "update_offset": 875598969,
  "board_msg_id": 267,
