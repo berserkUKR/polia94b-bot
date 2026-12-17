@@ -43,11 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-29-lystopada-2026-onovlennya-1618/",
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-29-lystopada-2026/",
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-3-grudnya-2026-onovlennya-0121/",
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-3-grudnya-2026-onovlennya-2031/",
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-3-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-30-lystopada-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-4-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-5-grudnya-2026/",
@@ -546,6 +541,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-povidomlyayut-pro-vybuh7181/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-povidomyly-pro-pidozru-za-prodazh-neisnuyuchyh-kvartyr-i-parkomists-majzhe-na-85-tys-dolariv/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-pratsyuyut-majzhe-300-punktiv-nezlamnosti-vid-biznesu-de-znajty-najblyzhchyj/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-prolunaly-vybuhy-goryat-avto-poshkodzhena-tserkva/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-prolunav-vybuh-shho-vidomo178950/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-prolunav-vybuh-shho-vidomo7189403/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-provedut-festyval-feministychnogo-kino-filma/",
@@ -572,6 +568,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026-3/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026-4/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026-5/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026-6/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-povertayutsya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-skasuvaly-ekstreni-avariyni-vidklyuchennya-i-povertayutsya-2026/",
@@ -653,6 +650,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovani-ekstreni-vidklyuchennya-elektroenergiyi-2026-5/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovani-ekstreni-vidklyuchennya-svitla-2026-2/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-avariyni-vidklyuchennya-elektroenergiyi-2026/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-avariyni-vidklyuchennya-za-komandoyu-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-vidklyuchennya-elektroenergiyi-2026-2/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-vidklyuchennya-elektroenergiyi-2026-3/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-zastosovuyut-ekstreni-vidklyuchennya-elektroenergiyi-2026/",
@@ -1042,12 +1040,14 @@
   "tg:korbanofficial/13661",
   "tg:korbanofficial/13662",
   "tg:korbanofficial/13663",
-  "tg:korbanofficial/13664"
+  "tg:korbanofficial/13664",
+  "tg:korbanofficial/13665",
+  "tg:korbanofficial/13666"
  ],
  "update_offset": 875598972,
  "board_msg_id": 267,
- "sig_today": "2026-12-17|[\"ScheduleApplies\", [[\"2026-12-17T00:00:00+02:00\", \"2026-12-17T02:00:00+02:00\"], [\"2026-12-17T05:30:00+02:00\", \"2026-12-17T12:30:00+02:00\"], [\"2026-12-17T16:00:00+02:00\", \"2026-12-17T23:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-18|[\"WaitingForSchedule\", []]",
+ "sig_today": "2026-12-18|[\"ScheduleApplies\", [[\"2026-12-18T02:30:00+02:00\", \"2026-12-18T09:30:00+02:00\"], [\"2026-12-18T13:00:00+02:00\", \"2026-12-18T20:00:00+02:00\"], [\"2026-12-18T23:30:00+02:00\", \"2026-12-19T00:00:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-19|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
  "board_pinned_v2": true
 }
