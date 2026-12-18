@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-8-grudnya-2026-onovlennya-0138/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-8-grudnya-2026-onovlennya-0715/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-8-grudnya-2026-onovlennya-0758/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-8-grudnya-2026-onovlennya-1220/",
@@ -1042,12 +1041,13 @@
   "tg:korbanofficial/13665",
   "tg:korbanofficial/13666",
   "tg:korbanofficial/13667",
-  "tg:korbanofficial/13668"
+  "tg:korbanofficial/13668",
+  "tg:korbanofficial/13669"
  ],
  "update_offset": 875598972,
  "board_msg_id": 267,
- "sig_today": "2026-12-18|[\"ScheduleApplies\", [[\"2026-12-18T02:30:00+02:00\", \"2026-12-18T09:30:00+02:00\"], [\"2026-12-18T13:00:00+02:00\", \"2026-12-18T20:00:00+02:00\"], [\"2026-12-18T23:30:00+02:00\", \"2026-12-19T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-19|[\"WaitingForSchedule\", []]",
+ "sig_today": "2026-12-19|[\"ScheduleApplies\", [[\"2026-12-19T00:00:00+02:00\", \"2026-12-19T06:30:00+02:00\"], [\"2026-12-19T10:00:00+02:00\", \"2026-12-19T17:00:00+02:00\"], [\"2026-12-19T20:30:00+02:00\", \"2026-12-20T00:00:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-20|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
  "board_pinned_v2": true
 }
