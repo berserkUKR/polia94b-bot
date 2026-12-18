@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-30-lystopada-2026/",
-  "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-4-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-5-grudnya-2026/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-6-grudnya-2026-onovlennya-0012/",
   "news:https://www.dnipro.media/novyny-dnipro/grafiky-vidklyuchen-tsek-na-6-grudnya-2026/",
@@ -1042,7 +1040,9 @@
   "tg:korbanofficial/13663",
   "tg:korbanofficial/13664",
   "tg:korbanofficial/13665",
-  "tg:korbanofficial/13666"
+  "tg:korbanofficial/13666",
+  "tg:korbanofficial/13667",
+  "tg:korbanofficial/13668"
  ],
  "update_offset": 875598972,
  "board_msg_id": 267,
