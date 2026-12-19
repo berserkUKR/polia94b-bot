@@ -43,11 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/majzhe-20-atak-bezpilotnykamy-na-dnipropetrovshhynu-poshkodzheni-torgovelnyj-tsentr-sklady-pidpryyemstvo/",
-  "news:https://www.dnipro.media/novyny-dnipro/majzhe-20-atak-na-dnipropetrovshhynu-rosiyany-byly-po-shesty-rajonah/",
-  "news:https://www.dnipro.media/novyny-dnipro/majzhe-30-atak-na-dnipropetrovshhynu-poraneno-6-lyudej/",
-  "news:https://www.dnipro.media/novyny-dnipro/malyj-biznes-splatyv-do-byudzhetiv-dnipropetrovshhyny-majzhe-7-1-mlrd-grn-yedynogo-podatku/",
-  "news:https://www.dnipro.media/novyny-dnipro/marstek-solarprosumer-award-nimechchyna-de-kupyty-v-ukrayini/",
   "news:https://www.dnipro.media/novyny-dnipro/masshtabni-znestrumlennya-na-shodi-ukrayiny-cherez-vorozhi-udary/",
   "news:https://www.dnipro.media/novyny-dnipro/meshkantsi-peremogy-118-zvernulysya-z-vidkrytym-lystom-do-mera-dnipra-z-pryvodu-memorialu-zhertvam-rosijskogo-udaru/",
   "news:https://www.dnipro.media/novyny-dnipro/metropoliten-dnipra-planuye-vzyaty-144-mln-grn-kredytu-zminylysya-bank-ta-umovy-pozyky/",
@@ -73,6 +68,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-pratsyuyut-ponad-500-punktiv-nezlamnosti/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-sudy-vynesly-71-vyrok-za-poshyrennya-informatsiyi-pro-zsu/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-testuyut-novyj-format-grafikiv-vidklyuchen-svitla/",
+  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-u-margantsi-zapustyly-bezkoshtovnyj-avtobusnyj-marshrut-kiltsevyj-a/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-vorog-zavdaly-kilka-masovanyh-raketnyh-atak/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-vstanovyly-228-mobilnyh-ukryttiv-skilky-lyudej-mozhut-shovatysya/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-za-10-misyatsiv-2026-roku-ponad-15-tys-zhinok-vidkryly-vlasnyj-biznes/",
@@ -261,6 +257,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-18-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-19-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-19-vykhidni/",
+  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-20-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-17-1324/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-19-1342/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-23-1331/",
@@ -1042,13 +1039,15 @@
   "tg:korbanofficial/13669",
   "tg:korbanofficial/13670",
   "tg:korbanofficial/13672",
-  "tg:korbanofficial/13673"
+  "tg:korbanofficial/13673",
+  "tg:korbanofficial/13674",
+  "tg:korbanofficial/13675",
+  "tg:korbanofficial/13676"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
- "sig_today": "2026-12-19|[\"ScheduleApplies\", [[\"2026-12-19T00:00:00+02:00\", \"2026-12-19T06:30:00+02:00\"], [\"2026-12-19T10:00:00+02:00\", \"2026-12-19T17:00:00+02:00\"], [\"2026-12-19T20:30:00+02:00\", \"2026-12-20T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-20|[\"ScheduleApplies\", [[\"2026-12-20T00:00:00+02:00\", \"2026-12-20T03:30:00+02:00\"], [\"2026-12-20T07:00:00+02:00\", \"2026-12-20T14:00:00+02:00\"], [\"2026-12-20T17:30:00+02:00\", \"2026-12-21T00:00:00+02:00\"]]]",
+ "sig_today": "2026-12-20|[\"ScheduleApplies\", [[\"2026-12-19T00:00:00+02:00\", \"2026-12-19T06:30:00+02:00\"], [\"2026-12-19T10:00:00+02:00\", \"2026-12-19T17:00:00+02:00\"], [\"2026-12-19T20:30:00+02:00\", \"2026-12-20T00:00:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-21|[\"ScheduleApplies\", [[\"2026-12-20T00:00:00+02:00\", \"2026-12-20T03:30:00+02:00\"], [\"2026-12-20T07:00:00+02:00\", \"2026-12-20T14:00:00+02:00\"], [\"2026-12-20T17:30:00+02:00\", \"2026-12-21T00:00:00+02:00\"]]]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true,
- "note_tomorrow": "📅 Опубліковано графік на завтра о 20:55"
+ "board_pinned_v2": true
 }
