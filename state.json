@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshchyni-poshkodzheno-chotyry-energoobyekty-dtek-cherez-vorozhi-2026/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshchyni-ta-shche-trokh-oblastyakh-dtek-povernuv-2026/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-bijtsi-425-go-shturmovogo-polku-skelya-zvilnyly-selo-filiya/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-cherez-rosijski-obstrily-postrazhdalo-20-lyudej/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-cherez-rosijski-obstrily-ye-poraneni/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-cherez-rosijski-obstrily-zagynula-lyudyna-ta-ye-poraneni/",
@@ -179,6 +176,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/page/436/",
   "news:https://www.dnipro.media/novyny-dnipro/page/437/",
   "news:https://www.dnipro.media/novyny-dnipro/page/438/",
+  "news:https://www.dnipro.media/novyny-dnipro/page/439/",
   "news:https://www.dnipro.media/novyny-dnipro/peredavav-fsb-koordynaty-ukrayinskyh-vijskovyh-na-dnipropetrovshhyni-vykryly-jmovirnogo-rosijskogo-agenta-u-lavah-zsu/",
   "news:https://www.dnipro.media/novyny-dnipro/platnyky-dnipropetrovshhyny-splatyly-majzhe-13-mlrd-grn-pdfo-do-derzhbyudzhetu/",
   "news:https://www.dnipro.media/novyny-dnipro/platnyky-splatyly-ponad-68-2-mln-grn-renty-za-vydobuvannya-vugillya-na-dnipropetrovshhyni/",
@@ -252,6 +250,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-19-vykhidni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-20-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-20-zavtra/",
+  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-21-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-17-1324/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-19-1342/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-23-1331/",
@@ -1042,14 +1041,15 @@
   "tg:korbanofficial/13673",
   "tg:korbanofficial/13674",
   "tg:korbanofficial/13675",
-  "tg:korbanofficial/13676"
+  "tg:korbanofficial/13676",
+  "tg:korbanofficial/13677"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
  "sig_today": "2026-12-20|[\"ScheduleApplies\", [[\"2026-12-20T00:00:00+02:00\", \"2026-12-20T03:30:00+02:00\"], [\"2026-12-20T07:00:00+02:00\", \"2026-12-20T14:00:00+02:00\"], [\"2026-12-20T17:30:00+02:00\", \"2026-12-21T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-21|[\"WaitingForSchedule\", []]",
+ "sig_tomorrow": "2026-12-21|[\"ScheduleApplies\", [[\"2026-12-21T00:00:00+02:00\", \"2026-12-21T00:30:00+02:00\"], [\"2026-12-21T04:00:00+02:00\", \"2026-12-21T11:00:00+02:00\"], [\"2026-12-21T14:30:00+02:00\", \"2026-12-21T21:30:00+02:00\"]]]",
  "emergency_date": "2026-11-20",
  "board_pinned_v2": true,
  "note_today": "⚠️ Графік на сьогодні змінився о 02:49",
- "note_tomorrow": "⚠️ Графік на завтра змінився о 02:49"
+ "note_tomorrow": "📅 Опубліковано графік на завтра о 22:10"
 }
