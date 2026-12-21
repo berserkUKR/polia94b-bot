@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-pratsyuyut-ponad-500-punktiv-nezlamnosti/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-remont-pokrivel-sudu-za-2-16-mln-grn-doruchyly-odnij-kompaniyi-bez-vidkrytyh-torgiv/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-sudy-vynesly-71-vyrok-za-poshyrennya-informatsiyi-pro-zsu/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-testuyut-novyj-format-grafikiv-vidklyuchen-svitla/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-u-margantsi-zapustyly-bezkoshtovnyj-avtobusnyj-marshrut-kiltsevyj-a/",
   "news:https://www.dnipro.media/novyny-dnipro/na-dnipropetrovshhyni-vnochi-rosiyany-atakuvaly-dva-rajony/",
@@ -1042,12 +1039,16 @@
   "tg:korbanofficial/13676",
   "tg:korbanofficial/13677",
   "tg:korbanofficial/13678",
-  "tg:korbanofficial/13679"
+  "tg:korbanofficial/13679",
+  "tg:korbanofficial/13680",
+  "tg:korbanofficial/13681",
+  "tg:korbanofficial/13682"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
  "sig_today": "2026-12-21|[\"ScheduleApplies\", [[\"2026-12-21T00:00:00+02:00\", \"2026-12-21T00:30:00+02:00\"], [\"2026-12-21T04:00:00+02:00\", \"2026-12-21T11:00:00+02:00\"], [\"2026-12-21T14:30:00+02:00\", \"2026-12-21T21:30:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-22|[\"WaitingForSchedule\", []]",
+ "sig_tomorrow": "2026-12-22|[\"ScheduleApplies\", [[\"2026-12-22T01:00:00+02:00\", \"2026-12-22T08:00:00+02:00\"], [\"2026-12-22T11:30:00+02:00\", \"2026-12-22T18:30:00+02:00\"], [\"2026-12-22T22:00:00+02:00\", \"2026-12-23T00:00:00+02:00\"]]]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_tomorrow": "📅 Опубліковано графік на завтра о 21:32"
 }
