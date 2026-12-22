@@ -43,11 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/na-prybyrannya-terytorij-bilya-zhytlovyh-budynkiv-u-dvoh-rajonah-dnipra-planuyut-vytratyty-u-2027-rotsi-57-2-mln-grn/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-rizdvyanyj-teatralnyj-festyval-u-dnipri-planuyut-vytratyty-663-tys-grn/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-troh-vulytsyah-u-dnipri-tymchasovo-nemaye-vody-cherez-avariyu/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-utrymannya-dorig-dnipropetrovshhyny-u-2027-2028-rokah-vytratyat-majzhe-19-mlrd-grn-pidryady-otrymala-odna-kompaniya/",
-  "news:https://www.dnipro.media/novyny-dnipro/na-zabezpechennya-roboty-miskrady-dnipra-vydilyat-majzhe-149-5-mln-grn-na-shho-yih-vytratyat/",
   "news:https://www.dnipro.media/novyny-dnipro/nato-maye-buty-sylnishym-za-rosiyu-mark-ryutte/",
   "news:https://www.dnipro.media/novyny-dnipro/navisho-pereviryati-tovar-pered-vidvantazhennyam-z-knr/",
   "news:https://www.dnipro.media/novyny-dnipro/nedobudovane-metro-u-dnipri-ukriplyatymut-za-49-5-mln-yevro-roboty-tryvatymut-try-roky/",
@@ -228,6 +223,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-21-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-21-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-22-zavtra/",
+  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-23-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-17-1324/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-19-1342/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-23-1331/",
@@ -352,6 +348,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-30-lystopada-vidbyta-ataka-voroga/",
   "news:https://www.dnipro.media/novyny-dnipro/taka-os-tse-tragediya-shho-zaraz-na-mistsi-vorozhoyi-ataky-u-dnipri/",
   "news:https://www.dnipro.media/novyny-dnipro/trendi-permanentnogo-makiyazhu-2027-prirodnist-suchasni-tekhniki-ta-individualna-estetika/",
+  "news:https://www.dnipro.media/novyny-dnipro/try-zagyblyh-i-poraneni-cherez-ataky-rosiyan-na-dnipropetrovshhynu/",
   "news:https://www.dnipro.media/novyny-dnipro/tsiny-na-dnipropetrovshhyni-za-misyats-zrosly-na-1-5/",
   "news:https://www.dnipro.media/novyny-dnipro/u-2027-rotsi-planuyut-dodatkovo-vydilyty-100-mln-grn-dlya-inspektsiyi-z-pytan-blagoustroyu-dniprovskoyi-miskrady/",
   "news:https://www.dnipro.media/novyny-dnipro/u-2027-rotsi-z-byudzhetu-mista-planuyut-vydilyty-1-55-mlrd-grn-na-pidtrymku-kp-dniprovskyj-elektrotransport/",
@@ -745,6 +742,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/z-rosijskogo-polonu-povernulysya-500-zahysnykiv-z-dnipropetrovshhyny/",
   "news:https://www.dnipro.media/novyny-dnipro/z-rosijskogo-polonu-povernulysya-shhe-46-zahysnykiv-z-dnipropetrovshhyny/",
   "news:https://www.dnipro.media/novyny-dnipro/z-rosijskogo-polonu-povernulysya-zahysnyky-z-dnipropetrovshhyny/",
+  "news:https://www.dnipro.media/novyny-dnipro/zaklady-kultury-dnipropetrovshhyny-mozhut-doluchytysya-do-proyektu-z-rozvytku-kulturnyh-poslug-u-gromadah/",
   "news:https://www.dnipro.media/novyny-dnipro/zasidannia-u-spravi-mykoly-tyshchenka-sud-perehliadav-video-obshukiv/",
   "news:https://www.dnipro.media/novyny-dnipro/zelenskyj-doruchyv-zaboronyty-media-vysvitlyuvaty-naslidky-rujnuvan-krytychnoyi-infrastruktury-ta-terminy-yiyi-vidnovlennya/",
   "news:https://www.dnipro.media/novyny-dnipro/zelenskyj-povidomyv-pro-zachystku-dobropillya-vid-rosijskyh-vijskovyh/",
@@ -1042,12 +1040,15 @@
   "tg:korbanofficial/13683",
   "tg:korbanofficial/13684",
   "tg:korbanofficial/13685",
-  "tg:korbanofficial/13686"
+  "tg:korbanofficial/13686",
+  "tg:korbanofficial/13687",
+  "tg:korbanofficial/13688"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
  "sig_today": "2026-12-22|[\"ScheduleApplies\", [[\"2026-12-22T01:00:00+02:00\", \"2026-12-22T08:00:00+02:00\"], [\"2026-12-22T11:30:00+02:00\", \"2026-12-22T18:30:00+02:00\"], [\"2026-12-22T22:00:00+02:00\", \"2026-12-23T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-23|[\"WaitingForSchedule\", []]",
+ "sig_tomorrow": "2026-12-23|[\"ScheduleApplies\", [[\"2026-12-23T00:00:00+02:00\", \"2026-12-23T05:00:00+02:00\"], [\"2026-12-23T12:00:00+02:00\", \"2026-12-23T15:30:00+02:00\"], [\"2026-12-23T19:00:00+02:00\", \"2026-12-24T00:00:00+02:00\"]]]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_tomorrow": "📅 Опубліковано графік на завтра о 23:05"
 }
