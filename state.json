@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/nato-maye-buty-sylnishym-za-rosiyu-mark-ryutte/",
-  "news:https://www.dnipro.media/novyny-dnipro/navisho-pereviryati-tovar-pered-vidvantazhennyam-z-knr/",
-  "news:https://www.dnipro.media/novyny-dnipro/nedobudovane-metro-u-dnipri-ukriplyatymut-za-49-5-mln-yevro-roboty-tryvatymut-try-roky/",
   "news:https://www.dnipro.media/novyny-dnipro/nikopol-elektroenerhiya-marzha/",
   "news:https://www.dnipro.media/novyny-dnipro/oleksandr-lickevich-yak-premialnomu-biznesu-zberegti-pributkovist-pid-chas-krizovikh-periodiv/",
   "news:https://www.dnipro.media/novyny-dnipro/oprylyudnenyj-proyekt-poryadku-dennogo-sesiyi-dniprovskoyi-miskrady-zaplanovanoyi-na-9-grudnya/",
@@ -1042,7 +1039,10 @@
   "tg:korbanofficial/13685",
   "tg:korbanofficial/13686",
   "tg:korbanofficial/13687",
-  "tg:korbanofficial/13688"
+  "tg:korbanofficial/13688",
+  "tg:korbanofficial/13689",
+  "tg:korbanofficial/13690",
+  "tg:korbanofficial/13691"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
