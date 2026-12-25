@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/page/378/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/379/",
   "news:https://www.dnipro.media/novyny-dnipro/page/380/",
   "news:https://www.dnipro.media/novyny-dnipro/page/381/",
   "news:https://www.dnipro.media/novyny-dnipro/page/382/",
@@ -187,6 +185,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-24-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-25-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-25-zavtra/",
+  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-26-vykhidni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-17-1324/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-19-1342/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-23-1331/",
@@ -1042,7 +1041,8 @@
   "tg:korbanofficial/13701",
   "tg:korbanofficial/13703",
   "tg:korbanofficial/13704",
-  "tg:korbanofficial/13705"
+  "tg:korbanofficial/13705",
+  "tg:korbanofficial/13706"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
