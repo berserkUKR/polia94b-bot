@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/page/380/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/381/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/382/",
   "news:https://www.dnipro.media/novyny-dnipro/page/383/",
   "news:https://www.dnipro.media/novyny-dnipro/page/384/",
   "news:https://www.dnipro.media/novyny-dnipro/page/385/",
@@ -309,6 +306,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-21-lystopada-za-danymy-genshtabu/",
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-23-lystopada-dani-genshtabu/",
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-24-lystopada-odna-shturmova-diya-bilya-kalynivskogo/",
+  "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-25-grudnya-zafiksovano-p-yat-atak/",
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-25-lystopada-vidbyly-dvi-ataky-bilya-voskresenky/",
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-27-lystopada-dani-genshtabu/",
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-30-lystopada-vidbyta-ataka-voroga/",
@@ -1042,12 +1040,14 @@
   "tg:korbanofficial/13703",
   "tg:korbanofficial/13704",
   "tg:korbanofficial/13705",
-  "tg:korbanofficial/13706"
+  "tg:korbanofficial/13706",
+  "tg:korbanofficial/13707",
+  "tg:korbanofficial/13708"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
- "sig_today": "2026-12-25|[\"ScheduleApplies\", [[\"2026-12-25T02:30:00+02:00\", \"2026-12-25T09:30:00+02:00\"], [\"2026-12-25T13:00:00+02:00\", \"2026-12-25T20:00:00+02:00\"], [\"2026-12-25T23:30:00+02:00\", \"2026-12-26T00:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-26|[\"WaitingForSchedule\", []]",
+ "sig_today": "2026-12-26|[\"WaitingForSchedule\", []]",
+ "sig_tomorrow": "2026-12-27|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
  "board_pinned_v2": true
 }
