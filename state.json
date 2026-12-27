@@ -43,8 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/page/404/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/405/",
   "news:https://www.dnipro.media/novyny-dnipro/page/406/",
   "news:https://www.dnipro.media/novyny-dnipro/page/407/",
   "news:https://www.dnipro.media/novyny-dnipro/page/408/",
@@ -165,6 +163,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-25-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-26-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-26-vykhidni/",
+  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-27-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-27-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-17-1324/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-19-1342/",
@@ -232,6 +231,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipro-zagynula-lyudyna-ye-poraneni/",
   "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipro-zagynula-zhinka-poshkodzheno-infrastrukturu/",
   "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipro/",
+  "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipropetrovshhynu-dev-yat-raziv-byly-po-energetychnij-infrastrukturi/",
   "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipropetrovshhynu-dronamy-ye-poraneni-ta-pozhezhi/",
   "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipropetrovshhynu-poshkodzhena-infrastruktura-ta-avtobus/",
   "news:https://www.dnipro.media/novyny-dnipro/rosiyany-atakuvaly-dnipropetrovshhynu-trychi-poranenyj-cholovik-u-dnipri/",
@@ -1046,8 +1046,9 @@
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
- "sig_today": "2026-12-27|[\"WaitingForSchedule\", []]",
+ "sig_today": "2026-12-27|[\"ScheduleApplies\", [[\"2026-12-27T10:30:00+02:00\", \"2026-12-27T14:00:00+02:00\"]]]",
  "sig_tomorrow": "2026-12-28|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_today": "⚠️ Графік на сьогодні змінився о 09:51"
 }
