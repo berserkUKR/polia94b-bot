@@ -43,10 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/page/418/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/419/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/420/",
-  "news:https://www.dnipro.media/novyny-dnipro/page/421/",
   "news:https://www.dnipro.media/novyny-dnipro/page/423/",
   "news:https://www.dnipro.media/novyny-dnipro/page/425/",
   "news:https://www.dnipro.media/novyny-dnipro/page/427/",
@@ -1042,14 +1038,16 @@
   "tg:korbanofficial/13714",
   "tg:korbanofficial/13715",
   "tg:korbanofficial/13716",
-  "tg:korbanofficial/13717"
+  "tg:korbanofficial/13717",
+  "tg:korbanofficial/13718",
+  "tg:korbanofficial/13719",
+  "tg:korbanofficial/13720",
+  "tg:korbanofficial/13721"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
- "sig_today": "2026-12-27|[\"ScheduleApplies\", [[\"2026-12-27T10:30:00+02:00\", \"2026-12-27T14:00:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-28|[\"ScheduleApplies\", [[\"2026-12-28T07:30:00+02:00\", \"2026-12-28T11:00:00+02:00\"], [\"2026-12-28T18:00:00+02:00\", \"2026-12-28T21:30:00+02:00\"]]]",
+ "sig_today": "2026-12-28|[\"ScheduleApplies\", [[\"2026-12-28T07:30:00+02:00\", \"2026-12-28T11:00:00+02:00\"], [\"2026-12-28T18:00:00+02:00\", \"2026-12-28T21:30:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-29|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true,
- "note_today": "⚠️ Графік на сьогодні змінився о 09:51",
- "note_tomorrow": "📅 Опубліковано графік на завтра о 21:38"
+ "board_pinned_v2": true
 }
