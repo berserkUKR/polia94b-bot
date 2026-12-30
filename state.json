@@ -43,7 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/platnyky-splatyly-ponad-68-2-mln-grn-renty-za-vydobuvannya-vugillya-na-dnipropetrovshhyni/",
   "news:https://www.dnipro.media/novyny-dnipro/plitka-na-pidlogu-v-suchasnomu-inter-yeri-yak-poyednati-praktichnist-komfort-i-dizain/",
   "news:https://www.dnipro.media/novyny-dnipro/pochesne-konsulstvo-avstriyi-u-dnipri-tymchasovo-perejshlo-na-dystantsijnu-robotu-cherez-poshkodzhennya-budivli/",
   "news:https://www.dnipro.media/novyny-dnipro/podatkova-sluzhba-dnipropetrovshhyny-planuye-vytratyty-6-5-mln-grn-na-ohoronu-svoyih-budivel/",
@@ -1042,13 +1041,13 @@
   "tg:korbanofficial/13725",
   "tg:korbanofficial/13726",
   "tg:korbanofficial/13727",
-  "tg:korbanofficial/13728"
+  "tg:korbanofficial/13728",
+  "tg:korbanofficial/13729"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
- "sig_today": "2026-12-29|[\"ScheduleApplies\", [[\"2026-12-29T06:00:00+02:00\", \"2026-12-29T08:00:00+02:00\"], [\"2026-12-29T16:00:00+02:00\", \"2026-12-29T18:30:00+02:00\"]]]",
- "sig_tomorrow": "2026-12-30|[\"ScheduleApplies\", [[\"2026-12-30T12:00:00+02:00\", \"2026-12-30T15:30:00+02:00\"]]]",
+ "sig_today": "2026-12-30|[\"ScheduleApplies\", [[\"2026-12-30T12:00:00+02:00\", \"2026-12-30T15:30:00+02:00\"]]]",
+ "sig_tomorrow": "2026-12-31|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true,
- "note_tomorrow": "📅 Опубліковано графік на завтра о 22:12"
+ "board_pinned_v2": true
 }
