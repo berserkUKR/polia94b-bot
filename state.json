@@ -43,11 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-13-zavtra/",
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-14-zavtra/",
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-15-sogodni/",
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-15-zavtra/",
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-16-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-17-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-17-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-18-zavtra/",
@@ -72,6 +67,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-30-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-31-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-31-zavtra/",
+  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2027-01-01-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-17-1324/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-19-1342/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-poperedzhennia-2026-11-23-1331/",
@@ -201,6 +197,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/sud-prodovzhyv-obov-yazky-mykoly-tyshhenka-u-spravi-pro-nezakonne-pozbavlennya-voli-lyudyny-v-dnipri/",
   "news:https://www.dnipro.media/novyny-dnipro/sud-u-synelnykovomu-vidremontuyut-za-tyzhden-i-1-3-mln-grn-pidryadnyka-obraly-bez-torgiv/",
   "news:https://www.dnipro.media/novyny-dnipro/sud-zobov-yazav-pidpryyemstvo-splatyty-ponad-2-mln-grn-do-byudzhetu-na-dnipropetrovshhyni/",
+  "news:https://www.dnipro.media/novyny-dnipro/syly-oborony-zvilnyly-ponad-1200-kv-km-terytorij-u-dnipropetrovskij-oblasti-ta-vidnovyly-kontrol-u-37-naselenyh-punktah/",
   "news:https://www.dnipro.media/novyny-dnipro/syly-ppo-zbyly-12-bezpilotnykiv-nad-dnipropetrovshhynoyu/",
   "news:https://www.dnipro.media/novyny-dnipro/syly-ppo-zbyly-dev-yat-vorozhyh-bpla-nad-dnipropetrovshhynoyu/",
   "news:https://www.dnipro.media/novyny-dnipro/sytuatsiya-na-fronti-bilya-dnipropetrovshhyny-14-lystopada-dani-genshtabu/",
@@ -472,6 +469,7 @@
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-tymchasovo-prypynyat-vodopostachannya-v-nyzhnij-chastyni-prydniprovskogo/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-u-2027-rotsi-planuyut-vydilyty-371-5-mln-grn-na-nedobudovane-metro-shho-peredbachaye-finplan-kp-dniprovskyj-metropoliten/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-v-grudni-vidbudetsya-pozachergova-sesiya-miskoyi-rady/",
+  "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-v-sichni-vidbudetsya-sesiya-miskoyi-rady-2/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-veteranam-z-invalidnistyu-bezkoshtovno-vydavatymut-smartfony-ta-smartgodynnyky-dlya-monitoryngu-zdorov-ya/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-vidbudetsya-sesiya-miskoyi-rady-u-grudni/",
   "news:https://www.dnipro.media/novyny-dnipro/u-dnipri-vidbudetsya-tseremoniya-peredachi-vyfleyemskogo-vognyu-myru-yak-doluchytysya/",
@@ -1042,12 +1040,15 @@
   "tg:korbanofficial/13764",
   "tg:korbanofficial/13765",
   "tg:korbanofficial/13766",
-  "tg:korbanofficial/13767"
+  "tg:korbanofficial/13767",
+  "tg:korbanofficial/13768",
+  "tg:korbanofficial/13769"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
  "sig_today": "2026-12-31|[\"ScheduleApplies\", [[\"2026-12-31T00:00:00+02:00\", \"2026-12-31T02:00:00+02:00\"], [\"2026-12-31T05:30:00+02:00\", \"2026-12-31T12:30:00+02:00\"], [\"2026-12-31T16:00:00+02:00\", \"2026-12-31T23:00:00+02:00\"]]]",
- "sig_tomorrow": "2027-01-01|[\"WaitingForSchedule\", []]",
+ "sig_tomorrow": "2027-01-01|[\"ScheduleApplies\", [[\"2027-01-01T06:00:00+02:00\", \"2027-01-01T09:30:00+02:00\"], [\"2027-01-01T15:00:00+02:00\", \"2027-01-01T20:00:00+02:00\"]]]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true
+ "board_pinned_v2": true,
+ "note_tomorrow": "📅 Опубліковано графік на завтра о 20:09"
 }
