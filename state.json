@@ -43,9 +43,6 @@
  ],
  "addr_init": true,
  "seen": [
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-17-sogodni/",
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-17-zavtra/",
-  "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-18-zavtra/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-19-sogodni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-19-vykhidni/",
   "news:https://www.dnipro.media/novyny-dnipro/pohoda-dnipro-2026-12-20-sogodni/",
@@ -1042,13 +1039,15 @@
   "tg:korbanofficial/13766",
   "tg:korbanofficial/13767",
   "tg:korbanofficial/13768",
-  "tg:korbanofficial/13769"
+  "tg:korbanofficial/13769",
+  "tg:korbanofficial/13779",
+  "tg:korbanofficial/13780",
+  "tg:korbanofficial/13781"
  ],
  "update_offset": 875598973,
  "board_msg_id": 267,
- "sig_today": "2026-12-31|[\"ScheduleApplies\", [[\"2026-12-31T00:00:00+02:00\", \"2026-12-31T02:00:00+02:00\"], [\"2026-12-31T05:30:00+02:00\", \"2026-12-31T12:30:00+02:00\"], [\"2026-12-31T16:00:00+02:00\", \"2026-12-31T23:00:00+02:00\"]]]",
- "sig_tomorrow": "2027-01-01|[\"ScheduleApplies\", [[\"2027-01-01T06:00:00+02:00\", \"2027-01-01T09:30:00+02:00\"], [\"2027-01-01T15:00:00+02:00\", \"2027-01-01T20:00:00+02:00\"]]]",
+ "sig_today": "2027-01-01|[\"ScheduleApplies\", [[\"2027-01-01T06:00:00+02:00\", \"2027-01-01T09:30:00+02:00\"], [\"2027-01-01T15:00:00+02:00\", \"2027-01-01T20:00:00+02:00\"]]]",
+ "sig_tomorrow": "2027-01-02|[\"WaitingForSchedule\", []]",
  "emergency_date": "2026-11-20",
- "board_pinned_v2": true,
- "note_tomorrow": "📅 Опубліковано графік на завтра о 20:09"
+ "board_pinned_v2": true
 }
